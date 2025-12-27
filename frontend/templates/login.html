@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Naa Prayaanam</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <h1>🎯 Naa Prayaanam</h1>
+            <p class="subtitle">నా ప్రయాణం - Track your daily progress and stay consistent</p>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username" required
+                        autocomplete="off">
+                </div>
+
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+
+            <div id="message" class="message"></div>
+        </div>
+
+        <!-- Developer Footer -->
+        <footer class="developer-footer">
+            <p>Developed by <strong>Bharath</strong></p>
+            <p>📞 <a href="tel:+916304079353">+91 6304079353</a></p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+</body>
+
+</html>
